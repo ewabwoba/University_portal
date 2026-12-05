@@ -1,0 +1,1 @@
+export { FacultyListPage } from './FacultyListPage';

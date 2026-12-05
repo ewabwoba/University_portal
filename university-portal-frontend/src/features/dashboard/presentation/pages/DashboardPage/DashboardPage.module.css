@@ -1,0 +1,6 @@
+.title { font-size: var(--text-xl); color: var(--color-navy); }
+.email { margin: var(--space-1) 0 var(--space-6); color: var(--color-ink-muted); }
+.facts { display: flex; flex-wrap: wrap; gap: var(--space-8); margin: 0; }
+.facts dt { font-size: var(--text-sm); color: var(--color-ink-muted); }
+.facts dd { margin: var(--space-1) 0 0; font-weight: 600; }
+.role { display: inline-block; margin-right: var(--space-2); padding: var(--space-1) var(--space-3); border-radius: var(--radius-sm); background: var(--color-green-100); color: var(--color-green); font-size: var(--text-sm); }

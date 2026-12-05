@@ -1,0 +1,5 @@
+.dialog { width: min(32rem, calc(100vw - 2rem)); padding: var(--space-6); border: 0; border-top: 4px solid var(--color-mustard); border-radius: var(--radius-lg); }
+.dialog::backdrop { background: rgb(11 31 75 / 0.55); }
+.header { display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-4); }
+.title { font-size: var(--text-lg); color: var(--color-navy); }
+.close { border: 0; background: transparent; font-size: 1.5rem; line-height: 1; cursor: pointer; color: var(--color-ink-muted); }

@@ -1,0 +1,1 @@
+export { SemesterFormModal } from './SemesterFormModal';

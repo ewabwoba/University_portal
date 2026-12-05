@@ -1,0 +1,4 @@
+.banner { margin-bottom: var(--space-6); padding: var(--space-4) var(--space-6); background: var(--color-navy); color: var(--color-white); border-left: 6px solid var(--color-mustard); border-radius: var(--radius-md); }
+.label { margin: 0; font-size: var(--text-sm); color: var(--color-mustard); font-weight: 600; text-transform: uppercase; letter-spacing: 0.04em; }
+.title { margin: var(--space-1) 0 0; font-family: var(--font-display); font-size: var(--text-lg); }
+.dates { margin: var(--space-1) 0 0; color: var(--color-navy-100); }

@@ -1,0 +1,10 @@
+.field { display: flex; flex-direction: column; gap: var(--space-1); }
+.label { font-weight: 600; font-size: var(--text-sm); }
+.input {
+  font: inherit; padding: var(--space-3);
+  border: 1.5px solid var(--color-border); border-radius: var(--radius-md);
+  background: var(--color-white); color: var(--color-black);
+}
+.input:focus-visible { border-color: var(--color-navy); }
+.input[aria-invalid='true'] { border-color: var(--color-danger); }
+.error { margin: 0; font-size: var(--text-sm); color: var(--color-danger); }

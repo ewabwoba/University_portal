@@ -1,0 +1,1 @@
+export { RegistrationListPage } from './RegistrationListPage';

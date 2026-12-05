@@ -1,0 +1,1 @@
+export { MyExamCardPage } from './MyExamCardPage';

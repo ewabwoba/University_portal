@@ -1,0 +1,9 @@
+.body { display: flex; flex-direction: column; gap: var(--space-4); }
+.summary { display: grid; grid-template-columns: 1fr auto; gap: var(--space-1) var(--space-4); margin: 0; }
+.summary dt, .summary dd { margin: 0; }
+.over { color: var(--color-danger); font-weight: 700; }
+.invoice { display: grid; grid-template-columns: 1fr auto; gap: var(--space-3); align-items: end; }
+.title { font-weight: 600; margin: 0; }
+.sub { display: block; font-weight: 400; color: var(--color-ink-muted); font-size: var(--text-sm); }
+.error { margin: 0; font-size: var(--text-sm); color: var(--color-danger); }
+.actions { display: flex; justify-content: flex-end; gap: var(--space-3); }

@@ -1,0 +1,4 @@
+.field { display: flex; flex-direction: column; gap: var(--space-1); }
+.label { font-weight: 600; font-size: var(--text-sm); }
+.select { font: inherit; padding: var(--space-3); border: 1.5px solid var(--color-border); border-radius: var(--radius-md); background: var(--color-white); }
+.select:focus-visible { border-color: var(--color-navy); }

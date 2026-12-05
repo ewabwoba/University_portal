@@ -1,0 +1,1 @@
+export { FeeStructureListPage } from './FeeStructureListPage';

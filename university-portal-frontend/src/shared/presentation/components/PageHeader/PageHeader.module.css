@@ -1,0 +1,4 @@
+.header { display: flex; justify-content: space-between; align-items: flex-start; gap: var(--space-4); margin-bottom: var(--space-6); }
+.title { font-size: var(--text-xl); color: var(--color-navy); }
+.description { margin: var(--space-1) 0 0; color: var(--color-ink-muted); }
+@media (max-width: 600px) { .header { flex-direction: column; } }

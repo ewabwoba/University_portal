@@ -1,0 +1,1 @@
+export { VerifyExamCardPage } from './VerifyExamCardPage';

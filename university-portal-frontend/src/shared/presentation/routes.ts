@@ -1,0 +1,26 @@
+/** Route paths used across the app. Add new paths here; never inline a path string in a component. */
+export const ROUTES = {
+  login: '/login',
+  dashboard: '/',
+  campuses: '/campuses',
+  faculties: '/faculties',
+  departments: '/departments',
+  programmes: '/programmes',
+  units: '/units',
+  curriculum: '/curriculum',
+  calendar: '/calendar',
+  offerings: '/offerings',
+  policies: '/policies',
+  audit: '/audit',
+  students: '/students',
+  users: '/users',
+  feeStructures: '/finance/fee-structures',
+  invoices: '/finance/invoices',
+  payments: '/finance/payments',
+  clearance: '/finance/clearance',
+  myRegistration: '/registration',
+  registrations: '/registrations',
+  myExamCard: '/exam-card',
+  /** Public: append the card reference, for example /verify/ABC123. */
+  verifyCard: '/verify',
+} as const;
