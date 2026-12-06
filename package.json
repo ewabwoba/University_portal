@@ -6,15 +6,16 @@
   "private": true,
   "license": "UNLICENSED",
   "type": "module",
-  "scripts": {
+  
+"scripts": {
   "build": "nest build",
   "deploy": "nest deploy",
   "seed": "node --env-file=.env dist/cli/seed.js",
   "format": "prettier --write \"src/**/*.ts\" \"test/**/*.ts\"",
-  "start": "nest start --env-file .env",
+  "start": "node dist/main.js",
   "start:dev": "nest start --watch --env-file .env",
   "start:debug": "nest start --debug --watch --env-file .env",
-  "start:prod": "node dist/main",
+  "start:prod": "node dist/main.js",
   "lint": "oxlint --type-aware src/ test/",
   "test": "vitest run",
   "test:watch": "vitest",
